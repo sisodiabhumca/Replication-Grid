@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-server
+.git
+.github
+coverage
+*.log
+.env
+.env.*
+!.env.local.example
+README.md
+docs
